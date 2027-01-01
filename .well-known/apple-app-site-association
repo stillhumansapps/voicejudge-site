@@ -332,6 +332,78 @@
             "comment": "Challenge link from a shared dub video"
           },
           {
+            "/": "/S1",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S1/",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S2",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S2/",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S3",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S3/",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S4",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S4/",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S5",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S5/",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S6",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S6/",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S7",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S7/",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S8",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S8/",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S9",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
+            "/": "/S9/",
+            "comment": "Challenge link from a shared dub video"
+          },
+          {
             "/": "/c/*",
             "comment": "Older challenge links: /c/K3 or /c/<scene id>"
           }
@@ -421,6 +493,24 @@
           "/T2/",
           "/T3",
           "/T3/",
+          "/S1",
+          "/S1/",
+          "/S2",
+          "/S2/",
+          "/S3",
+          "/S3/",
+          "/S4",
+          "/S4/",
+          "/S5",
+          "/S5/",
+          "/S6",
+          "/S6/",
+          "/S7",
+          "/S7/",
+          "/S8",
+          "/S8/",
+          "/S9",
+          "/S9/",
           "/c/*"
         ]
       }

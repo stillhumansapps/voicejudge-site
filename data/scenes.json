@@ -358,5 +358,86 @@
   "note": "Hushed and refined.",
   "pack": "TV Voices",
   "pro": false
+ },
+ {
+  "id": "one_chip",
+  "code": "S1",
+  "title": "One Chip",
+  "characters": "Nub & Mog",
+  "note": "Sweet liar vs slow volcano. The last line flips who wins.",
+  "pack": "Showdowns",
+  "pro": false
+ },
+ {
+  "id": "paper_crown",
+  "code": "S2",
+  "title": "The Paper Crown",
+  "characters": "Wren & The King",
+  "note": "Scream the truth at someone who will never hear it.",
+  "pack": "Showdowns",
+  "pro": false
+ },
+ {
+  "id": "practiced_this_speech",
+  "code": "S3",
+  "title": "I Practiced This Speech",
+  "characters": "General Krumb & Agent Mave",
+  "note": "The villain is the one who cracks.",
+  "pack": "Showdowns",
+  "pro": false
+ },
+ {
+  "id": "twenty_three_folds",
+  "code": "S4",
+  "title": "Twenty-Three Folds",
+  "characters": "Madame Oriel & Fenn",
+  "note": "Sweet, then a volcano, then sweet again.",
+  "pack": "Showdowns",
+  "pro": false
+ },
+ {
+  "id": "store_credit",
+  "code": "S5",
+  "title": "Store Credit",
+  "characters": "Mr. Pell & Kit",
+  "note": "One goes from a whisper to a scream, the other never changes.",
+  "pack": "Showdowns",
+  "pro": false
+ },
+ {
+  "id": "safety_inspector",
+  "code": "S6",
+  "title": "The Safety Inspector",
+  "characters": "Gus & Zeke",
+  "note": "A sweaty bluff against a calm, flat janitor.",
+  "pack": "Showdowns",
+  "pro": false
+ },
+ {
+  "id": "another_plate",
+  "code": "S7",
+  "title": "Another Plate",
+  "characters": "Nell & Dad?",
+  "note": "Pleasant, then flat. Doubt, then terror.",
+  "pack": "Showdowns",
+  "pro": true
+ },
+ {
+  "id": "the_blue_house",
+  "code": "S8",
+  "title": "The Blue House",
+  "characters": "Odell & Miss Vane",
+  "note": "Small talk, a cold reveal, a scream.",
+  "pack": "Showdowns",
+  "pro": true
+ },
+ {
+  "id": "final_centimeter",
+  "code": "S9",
+  "title": "The Final Centimeter",
+  "characters": "Joan & Clive",
+  "note": "Scream over a snail, then whisper.",
+  "pack": "Showdowns",
+  "pro": true
  }
 ]
